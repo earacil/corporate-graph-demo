@@ -1,0 +1,10 @@
+# neo4j-admin files are regenerated locally (same seed => same data as data/csv):
+#   python scripts/generate_data.py full && python scripts/generate_data.py delta
+data/admin/
+data/meta.json.bak
+data/parquet/*-header.csv
+data/parquet/delta/*-header.csv
+data/admin/*.report
+__pycache__/
+*.pyc
+.venv/
